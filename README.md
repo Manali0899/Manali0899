@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Manali Karankal</h1>
-<h3 align="center"> Software Developer | Data Engineer | Data Analyst | Chess Lover ♟️</h3>
+<h3 align="center"> Cloud Engineer | Data Engineer | Data Analyst | Chess Lover ♟️</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Passionate+about+clean+code;Building+full-stack+projects.;Always+learning+and+playing+chess+%F0%9F%8F%9F%EF%B8%8F" alt="Typing SVG" />
@@ -10,7 +10,7 @@
 ### 👩‍💻 About Me
 
 - 🎓 Master’s in Computer Science @ Pace University, New York ( Dec 2024)  
-- 🔎 Actively seeking: Full-time Software Developer and Data Enginnering roles 
+- 🔎 Actively seeking: Full-time Cloud Support Engineering roles and Software Developer roles 
 - 🛠️ Focus: Java • Spring Boot • Python • CI/CD • PostgreSQL • Docker • AWS/GCP  
 - 🧠 Side Quests: System Design, Data Engineering, Competitive Coding  
 - 🧳 Fun: I love to travel, explore hidden gems 🗺️, and play chess 🎯
@@ -27,17 +27,6 @@
 ![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=github) ![Jenkins](https://img.shields.io/badge/-Jenkins-000?&logo=jenkins) ![Docker](https://img.shields.io/badge/-Docker-000?&logo=docker)  
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=mongodb) ![AWS](https://img.shields.io/badge/-AWS-000?&logo=amazonaws) ![GCP](https://img.shields.io/badge/-GCP-000?&logo=googlecloud)
 
----
-
-### 📌 Featured Projects    #Projects will be live soon .. Stay Tuned!!#
-
-- 📝 [**Resume Parser & Analyzer**](https://github.com/yourusername/resume-parser): NLP tool to evaluate resume-job fit & suggest improvements  
-- 📦 [**Inventory SaaS for Small Biz**](https://github.com/yourusername/inventory-management): End-to-end inventory & order tracking web app  
-- 🤝 [**CodeBuddy**](https://github.com/yourusername/codebuddy): Platform to pair developers for LeetCode-style coding practice
-
-> 💡 Each project has a live demo & full documentation!
-
----
 
 ### 📍 Let’s Connect!
 
